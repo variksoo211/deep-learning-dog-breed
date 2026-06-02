@@ -3,7 +3,7 @@
 ![Status](https://img.shields.io/badge/Project-Completed-brightgreen)
 
 # Fine-Grained Dog Breed Classification using Deep Learning
-
+ 
 ## Project Overview
 
 This project focuses on fine-grained image classification using Deep Learning techniques.  
